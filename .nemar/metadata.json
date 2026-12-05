@@ -1,0 +1,68 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Yan, Yujie": {},
+    "Xu, Xiran": {},
+    "Zhu, Haolin": {},
+    "Tian, Pei": {},
+    "Ge, Zhongshu": {},
+    "Wu, Xihong": {},
+    "Chen, Jing": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.10803229",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001195",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001195",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Four-speaker EEG dataset (Yan et al., 2024)",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "12.64 GB (33 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".json",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "A BIDS-formatted EEG dataset recorded from 16 participants in a four-talker auditory attention decoding paradigm. The deposit contains 32 Biosemi recordings sampled at 1000 Hz, about 20 hours in total. It supports research on decoding auditory spatial attention from EEG in multi-talker environments.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "auditory attention decoding"
+    },
+    {
+      "term": "multi-talker speech"
+    },
+    {
+      "term": "spatial attention"
+    },
+    {
+      "term": "Attention",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
+    }
+  ],
+  "source_hash": "ff3565728913a3fb9f59651d45bf7b90b173c86325fba956f6bf13c42ec1d613"
+}
