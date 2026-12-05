@@ -1,0 +1,37 @@
+# Four-speaker EEG dataset (Yan et al., 2024)
+
+## What this dataset is
+
+BIDS (raw) EEG dataset: Four-speaker EEG dataset. This deposit contains 16 participant(s); 32 EEG recording(s); task(s): data, evt. Source record: https://zenodo.org/doi/10.5281/zenodo.10803229.
+Please cite these original paper where this dataset was presented: Yan, Y., Xu, X., Zhu, H., Tian, P., Ge, Z., Wu, X., Chen, J. “Auditory Attention Decoding in Four-Talker Environment with EEG”. in Interspeech 2024, Kos, Greece, Republic of: ISCA, Sep.2024, pp. 432-436 X. Xu, B.Wang, Y. Yan, X.Wu, and J. Chen, “A DenseNet-Based Method for Decoding Auditory Spatial Attention with EEG,” in ICASSP 2024 - 2024 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP). Seoul, Korea, Republic of: IEEE, Apr. 2024, pp. 1946–1950. In our code repository https://github.com/xuxiran/AAD_4direction_code.git , we have provided the envelopes of the experimental stimuli. If you require the original speech stimuli for auditory attention decoding (AAD) tasks, please feel free to contact us via email 2301111611@stu.pku.edu.cn and provide a brief explanation of your research needs. The details of the setup for the experiment was mentioned in the original paper.
+
+This BIDS dataset contains 32 recordings (32 BDF) from 16 subject labels, 20.0 h of data in total (measured from the file headers).
+
+
+## Citation and contact
+
+Yan, Yujie, Xu, Xiran, Zhu, Haolin, Tian, Pei, Ge, Zhongshu, Wu, Xihong, Chen, Jing. "Four-speaker EEG dataset". https://zenodo.org/doi/10.5281/zenodo.10803229. This deposit is a signal-identical BIDS conversion of that release.
+
+## Source
+Upstream record: Four-speaker EEG dataset (Yan et al., 2024), https://doi.org/10.5281/zenodo.10803229 (CC-BY-4.0), retrieved 2026-12-05.
+Participant count: the upstream record's description states no participant count (its other files or its paper may); the 16 subject labels come from the upstream file and folder names, and no mapping of labels to participants was added or inferred.
+
+## What was converted
+- Every EEG/physiological recording in EDF, BDF, BrainVision or WFDB format found in the upstream record, one BIDS recording per upstream file. Subject, session, task and run labels come from the upstream file and folder names.
+- EDF/BDF files are copied unmodified (no filtering, resampling or channel removal); only the header date, patient and recording fields were anonymised.
+
+## What was left out
+Files of the upstream record that are not recordings are not part of this deposit: everything in the 1 upstream archive(s) other than the recording files. See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
+
+## Conversion
+
+Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values. Sidecar sampling frequency: 1000.0 Hz.
+
+## Licence and ethics status (2026-12-05)
+
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
+- Ethics approvals recorded in dataset_description.json: The design of the experiment was planned in accordance with ethics guidelines and was approved by the Peking University Institutional Review Board.
+
+## At a glance
+
+- 16 participant(s); 32 EEG recording(s); task(s): data, evt; device (sidecar): Biosemi; sampling 1000.0 Hz (conversion is signal-identical; details in Conversion above).

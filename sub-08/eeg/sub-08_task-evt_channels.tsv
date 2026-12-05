@@ -1,0 +1,2 @@
+name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
+Empty Event Data	EEG	n/a	0.0	0.5	ElectroEncephaloGram	1	good	n/a

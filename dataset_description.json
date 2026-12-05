@@ -1,0 +1,29 @@
+{
+  "Name": "Four-speaker EEG dataset (Yan et al., 2024)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Yan, Yujie",
+    "Xu, Xiran",
+    "Zhu, Haolin",
+    "Tian, Pei",
+    "Ge, Zhongshu",
+    "Wu, Xihong",
+    "Chen, Jing"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.10803229",
+      "URL": "https://zenodo.org/doi/10.5281/zenodo.10803229"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://zenodo.org/doi/10.5281/zenodo.10803229"
+  ],
+  "EthicsApprovals": [
+    "The design of the experiment was planned in accordance with ethics guidelines and was approved by the Peking University Institutional Review Board."
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
