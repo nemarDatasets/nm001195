@@ -1,3 +1,10 @@
+1.0.2 2026-12-06
+  - Relabelled the 16 recordings: task-fourtalkerattention (the four-talker auditory attention task of Yan et al., Interspeech 2024) replaces task-data, which was the recorder's file name data.bdf.
+  - Removed the 16 evt.bdf event files as recordings (task-evt, 1 Hz, "Empty Event Data"); their annotations are now the events.tsv of each recording (1284 markers, codes as recorded) with a new task-fourtalkerattention_events.json. The recording time is 19.63 h (it was 19.98 h with the event files).
+  - Corrected the sidecars and channels.tsv: Manufacturer Neuracle (NeuSen Wireless EEG/ERP) instead of Biosemi; units uV instead of n/a; HEOR, HEOL, VEOU and VEOL typed EOG; P3 of sub-01 marked bad (constant at the amplifier range limit); hardware filter from the BDF header (HP: DC, LP: 250).
+  - Rewrote the README in full: the upstream record, its version and DOI, participant and recording counts and their relation to the paper, label key, events, what was changed in the headers, what was left out, the ethics sentence and its source, the licence.
+  - Added the Interspeech 2024 paper (doi 10.21437/Interspeech.2024-739), the ICASSP 2024 paper and the code repository to ReferencesAndLinks; SourceDatasets now points to the record page; participants.json now describes the label.
+
 1.0.1 2026-12-05
   - aligned README H1 title with dataset Name.
   - normalized SourceDatasets DOI to bare identifier.

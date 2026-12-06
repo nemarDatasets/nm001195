@@ -1,0 +1,65 @@
+{
+  "onset": {
+    "Description": "Onset of the marker in seconds from the start of the recording (annotation onset in upstream evt.bdf; upstream's importer pop_importNeuracle places these onsets on the time axis of data.bdf).",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Duration recorded in the annotation; 0 for every marker.",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Marker code exactly as annotated in evt.bdf by the NeuSen Recorder (integer 1-40). Markers come in pairs of the same code 60 s apart; what the second marker of a pair marks is not documented upstream.",
+    "Levels": {
+      "1": "Marker code 1 as recorded",
+      "2": "Marker code 2 as recorded",
+      "3": "Marker code 3 as recorded",
+      "4": "Marker code 4 as recorded",
+      "5": "Marker code 5 as recorded",
+      "6": "Marker code 6 as recorded",
+      "7": "Marker code 7 as recorded",
+      "8": "Marker code 8 as recorded",
+      "9": "Marker code 9 as recorded",
+      "10": "Marker code 10 as recorded",
+      "11": "Marker code 11 as recorded",
+      "12": "Marker code 12 as recorded",
+      "13": "Marker code 13 as recorded",
+      "14": "Marker code 14 as recorded",
+      "15": "Marker code 15 as recorded",
+      "16": "Marker code 16 as recorded",
+      "17": "Marker code 17 as recorded",
+      "18": "Marker code 18 as recorded",
+      "19": "Marker code 19 as recorded",
+      "20": "Marker code 20 as recorded",
+      "21": "Marker code 21 as recorded",
+      "22": "Marker code 22 as recorded",
+      "23": "Marker code 23 as recorded",
+      "24": "Marker code 24 as recorded",
+      "25": "Marker code 25 as recorded",
+      "26": "Marker code 26 as recorded",
+      "27": "Marker code 27 as recorded",
+      "28": "Marker code 28 as recorded",
+      "29": "Marker code 29 as recorded",
+      "30": "Marker code 30 as recorded",
+      "31": "Marker code 31 as recorded",
+      "32": "Marker code 32 as recorded",
+      "33": "Marker code 33 as recorded",
+      "34": "Marker code 34 as recorded",
+      "35": "Marker code 35 as recorded",
+      "36": "Marker code 36 as recorded",
+      "37": "Marker code 37 as recorded",
+      "38": "Marker code 38 as recorded",
+      "39": "Marker code 39 as recorded",
+      "40": "Marker code 40 as recorded"
+    }
+  },
+  "value": {
+    "Description": "The same marker code as an integer."
+  },
+  "sample": {
+    "Description": "Onset as a sample index at 1000 Hz, first sample 0 (onset in seconds times 1000, rounded)."
+  },
+  "attended_azimuth_deg": {
+    "Description": "Azimuth in degrees of the loudspeaker the listener was cued to attend in the trial with this marker code. Derived from the upstream code repository https://github.com/xuxiran/AAD_4direction_code: file AAD/analysis/matlab/code_space/sb_dir/1.mat (variable dire, 40 values, 1 for labels 1-10, 2 for 11-20, 3 for 21-30, 4 for 31-40), which preprocess_IIR.m applies to every participant, and the paper (Yan et al., Interspeech 2024, section 2.8: classes 1, 2, 3, 4 are the attended locations +30, -30, +90, -90 degrees). Not recorded in the EEG files themselves.",
+    "Units": "degrees"
+  }
+}

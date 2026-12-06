@@ -15,15 +15,24 @@
   "SourceDatasets": [
     {
       "DOI": "10.5281/zenodo.10803229",
-      "URL": "https://zenodo.org/doi/10.5281/zenodo.10803229"
+      "URL": "https://zenodo.org/records/10803229"
     }
   ],
   "ReferencesAndLinks": [
-    "https://zenodo.org/doi/10.5281/zenodo.10803229"
+    "Yan, Y., Xu, X., Zhu, H., Tian, P., Ge, Z., Wu, X., Chen, J. (2024). Auditory Attention Decoding in Four-Talker Environment with EEG. Proc. Interspeech 2024, 432-436. doi:10.21437/Interspeech.2024-739",
+    "Xu, X., Wang, B., Yan, Y., Wu, X., Chen, J. (2024). A DenseNet-Based Method for Decoding Auditory Spatial Attention with EEG. ICASSP 2024, 1946-1950. doi:10.1109/ICASSP48485.2024.10448013",
+    "https://github.com/xuxiran/AAD_4direction_code",
+    "https://zenodo.org/records/10803229"
   ],
   "EthicsApprovals": [
     "The design of the experiment was planned in accordance with ethics guidelines and was approved by the Peking University Institutional Review Board."
   ],
-  "Version": "1.0.1",
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "Version": "1.0.2",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "Funding": [
+    "National Key Research and Development Program of China (No.2021ZD0201503)",
+    "National Natural Science Foundation of China (No.12074012)",
+    "High-performance Computing Platform of Peking University",
+    "Neuracle Technology (Changzhou) Co., Ltd."
+  ]
 }

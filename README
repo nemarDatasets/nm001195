@@ -2,36 +2,62 @@
 
 ## What this dataset is
 
-BIDS (raw) EEG dataset: Four-speaker EEG dataset. This deposit contains 16 participant(s); 32 EEG recording(s); task(s): data, evt. Source record: https://zenodo.org/doi/10.5281/zenodo.10803229.
-Please cite these original paper where this dataset was presented: Yan, Y., Xu, X., Zhu, H., Tian, P., Ge, Z., Wu, X., Chen, J. “Auditory Attention Decoding in Four-Talker Environment with EEG”. in Interspeech 2024, Kos, Greece, Republic of: ISCA, Sep.2024, pp. 432-436 X. Xu, B.Wang, Y. Yan, X.Wu, and J. Chen, “A DenseNet-Based Method for Decoding Auditory Spatial Attention with EEG,” in ICASSP 2024 - 2024 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP). Seoul, Korea, Republic of: IEEE, Apr. 2024, pp. 1946–1950. In our code repository https://github.com/xuxiran/AAD_4direction_code.git , we have provided the envelopes of the experimental stimuli. If you require the original speech stimuli for auditory attention decoding (AAD) tasks, please feel free to contact us via email 2301111611@stu.pku.edu.cn and provide a brief explanation of your research needs. The details of the setup for the experiment was mentioned in the original paper.
+This dataset is a BIDS conversion of the raw EEG recordings of an auditory attention decoding experiment with four simultaneous talkers. Sixteen listeners sat in the centre of a ring of four loudspeakers in an anechoic chamber. In each of 40 trials of about 60 s, four Mandarin speech streams were played at once, one from each loudspeaker, and the listener attended to the stream from one loudspeaker direction and ignored the other three. The EEG was recorded continuously with a 64-channel Neuracle NeuSen wireless amplifier at 1000 Hz. The experiment is described in the paper Yan, Xu, Zhu, Tian, Ge, Wu and Chen, "Auditory Attention Decoding in Four-Talker Environment with EEG", Proc. Interspeech 2024, pp. 432-436, https://doi.org/10.21437/Interspeech.2024-739. The upstream record itself contains no description of the data. Its description text asks users to cite that paper and a second paper (Xu et al., "A DenseNet-Based Method for Decoding Auditory Spatial Attention with EEG", ICASSP 2024, https://doi.org/10.1109/ICASSP48485.2024.10448013), points to the authors' code repository https://github.com/xuxiran/AAD_4direction_code, which holds the envelopes of the speech stimuli, and says that the original speech stimuli can be requested from the authors. The stimuli are not part of this dataset.
 
-This BIDS dataset contains 32 recordings (32 BDF) from 16 subject labels, 20.0 h of data in total (measured from the file headers).
+## Source and version
 
+- Upstream record: "Four-speaker EEG dataset", Zenodo record 10803229, DOI 10.5281/zenodo.10803229, https://zenodo.org/records/10803229, published 2024-03-11, licence CC-BY-4.0. The record has a single version and carries no version number. dataset_description.json (SourceDatasets), this README and CHANGES give the same DOI and record.
+- The record holds one file, EEG_raw.zip (8,780,644,897 bytes), with one folder per participant (sub1 to sub16) containing data.bdf, evt.bdf and recordInformation.json. The authors listed in dataset_description.json are the seven creators of the record.
+- The Name of this dataset is the record title with the first author and year added, because the title has fewer than 25 characters.
 
-## Citation and contact
+## What is in the tree
 
-Yan, Yujie, Xu, Xiran, Zhu, Haolin, Tian, Pei, Ge, Zhongshu, Wu, Xihong, Chen, Jing. "Four-speaker EEG dataset". https://zenodo.org/doi/10.5281/zenodo.10803229. This deposit is a signal-identical BIDS conversion of that release.
+- 16 participants, sub-01 to sub-16. The number is the number of the upstream folder (sub1 is sub-01). The paper reports sixteen participants, so the count agrees with the paper and with the 16 folders of the record. The paper gives only group figures (ages 19 to 26 years, ten of the sixteen male, all right-handed native Mandarin speakers with normal hearing) and does not say which participant is which, so participants.tsv lists the labels only.
+- 16 recordings, one per participant: the upstream data.bdf of each folder, as sub-NN_task-fourtalkerattention_eeg.bdf with a channels.tsv, a JSON sidecar and an events.tsv. There are no session or run entities because every participant has exactly one recording. Each recording lasts 3969 to 5494 s; together they last 70,657 s, which is 19.63 hours, counted from the number of data records in the BDF headers (every file size equals the header size plus the data records).
+- task-fourtalkerattention_events.json describes the columns of the events files.
 
-## Source
-Upstream record: Four-speaker EEG dataset (Yan et al., 2024), https://doi.org/10.5281/zenodo.10803229 (CC-BY-4.0), retrieved 2026-12-05.
-Participant count: the upstream record's description states no participant count (its other files or its paper may); the 16 subject labels come from the upstream file and folder names, and no mapping of labels to participants was added or inferred.
+## Label key
 
-## What was converted
-- Every EEG/physiological recording in EDF, BDF, BrainVision or WFDB format found in the upstream record, one BIDS recording per upstream file. Subject, session, task and run labels come from the upstream file and folder names.
-- EDF/BDF files are copied unmodified (no filtering, resampling or channel removal); only the header date, patient and recording fields were anonymised.
+- task-fourtalkerattention: the four-talker auditory attention task of the paper (TaskName FourTalkerAttention). The upstream files are named data.bdf and evt.bdf; those names are file names of the NeuSen Recorder, not tasks, and are not used as labels. The task description in the sidecars is taken from section 2.2 of the paper.
+
+## Events
+
+The upstream folder of each participant also holds evt.bdf, the event file of the NeuSen Recorder. It is not a recording: it has two signals, "Empty Event Data" and "BDF Annotations", at 1 Hz for 80 to 82 s, and its content is a list of time-stamped marker annotations. The earlier version of this deposit (1.0.1) listed these 16 files as 16 extra EEG recordings of a task "evt" and counted their 0.36 hours as recording time; version 1.0.2 removed them. The markers are now in the events.tsv of each recording.
+
+- events.tsv has one row per annotation of evt.bdf, in the order of the file: onset in seconds, duration 0 (as annotated), trial_type and value (the annotation text, an integer from 1 to 40, exactly as recorded) and sample (onset times 1000, rounded). The file contains 1284 markers in total: 80 in each of 13 participants, 81 in sub-11 and in sub-13 and 82 in sub-14.
+- The markers come in pairs with the same code 60 s apart, one pair per trial, so a participant with 40 complete trials has 80 markers. In sub-11 (code 7), sub-13 (code 22) and sub-14 (code 12) one code occurs one or two times more than the others; these markers were kept as recorded and are not interpreted.
+- The onsets are the annotation onsets of evt.bdf. The upstream importer for these files (pop_importNeuracle.m in the code repository) places them directly on the time axis of data.bdf, and all onsets lie inside the recording of the participant. The dates of the two files are anonymised (below), so their start times cannot be compared in this deposit.
+- The paper and the record do not define the codes. The upstream code repository shows that the code is a trial label: cuteeg.m keeps one marker of each pair of equal consecutive codes, names the trial epoch after the code and cuts 60 s from that marker, and preprocess_IIR.m assigns the same attended direction to the same label for every participant (sb_dir/1.mat: label 1 to 10 class 1, 11 to 20 class 2, 21 to 30 class 3, 31 to 40 class 4; the paper's section 2.8 lists the classes 1, 2, 3 and 4 as the attended locations +30, -30, +90 and -90 degrees). The column attended_azimuth_deg of events.tsv holds this derived direction (30, -30, 90 or -90) for each marker; it was not recorded in the EEG files and comes from the code repository and the paper. In 14 of the 16 recordings every block of ten consecutive trials uses labels of a single class, which agrees with this reading; in sub-13 and sub-14 (the two recordings where an extra marker makes the pairing ambiguous) this block structure is not seen.
+
+## Channels, units and filters
+
+- 64 channels in the order of the BDF header: 59 EEG channels named by their 10-20 system positions, ECG (an electrocardiogram channel, typed ECG) and the four electro-oculogram channels HEOR, HEOL, VEOU and VEOL (typed EOG). Version 1.0.1 typed the four EOG channels as EEG.
+- Manufacturer is Neuracle (device NeuSen Wireless EEG/ERP, recorded with NeuSen Recorder, cap EEGCap64-V3.0, from the paper and from the recordInformation.json of the record). Version 1.0.1 gave Biosemi, which is only the default text that BDF headers start with.
+- Unit: the physical-dimension field of the BDF headers reads "?V" (the micro sign was lost when the recorder wrote the header). channels.tsv gives uV. This is an inference, not a statement of the record or the paper: the physical range of every channel is -375000 to 375000 for the 24-bit digital range of -8388608 to 8388607, i.e. 0.045 per digital step, which is a plausible amplifier range only in microvolts. The sample values in the files are unchanged.
+- Filters: the prefilter field of every channel in the BDF headers reads "HP: DC, LP: 250"; it is recorded as the hardware filter in the sidecars and as low_cutoff 0 and high_cutoff 250 in channels.tsv. No software filter is recorded in the files (SoftwareFilters n/a). The paper's re-referencing, down-sampling to 64 or 128 Hz and band-pass filters (2-8 Hz, 14-31 Hz) are steps of its analysis in EEGLAB and are not applied to these files. Because the amplifier input is DC-coupled, the signals contain slow drifts: the median over channels of the standard deviation within a recording lies between 0.96 and 4.4 mV, and a few channels have a standard deviation of 17 to 32 mV (sub-04 HEOR, sub-05 Fpz, Fz, FCz, PO3 and O1, sub-06 Fz, sub-15 PO6); these were measured on the files and left as recorded.
+- One channel is marked bad: P3 of sub-01 is constant at the negative end of the amplifier range (-375000 uV) for the whole recording. No other channel is constant or at the range limit in any of the 16 recordings.
+- The reference and ground electrodes, the mains frequency and the software version are not stated by the paper or the record, so EEGReference, EEGGround, PowerLineFrequency and the software version are n/a. Electrode positions follow the 10-20 system as in the paper; no electrode coordinates file was added.
+
+## What was converted and what was changed
+
+- The 16 data.bdf files are copied unchanged. No filtering, resampling, re-referencing or channel removal was done. In every file only the identification fields of the BDF header were replaced: the patient field and recording field by placeholders (the upstream headers hold the participants' initials, sex and a birth date, and the date and clock time of the recording), and the start date and time by 01.01.85 and 00.00.00. The calendar dates and clock times of the sessions are therefore not in the files. The channel names, sampling rate, physical and digital ranges and prefilter fields were not changed.
+- Everything else (BIDS file names, sidecars, channels.tsv, events.tsv, events.json, participants files, this README) was written for this deposit.
+- Version 1.0.2 relabelled the task from the file name "data" to fourtalkerattention, removed the 16 evt.bdf files and their sidecars as recordings (the files were moved out of the tree, not deleted), corrected the manufacturer, units, channel types and the bad channel, added events.tsv for all recordings, and restated the recording time (19.63 hours instead of 19.98).
 
 ## What was left out
-Files of the upstream record that are not recordings are not part of this deposit: everything in the 1 upstream archive(s) other than the recording files. See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
 
-## Conversion
+The record holds 16 data.bdf files, 16 evt.bdf files and 16 recordInformation.json files. All 16 data.bdf files are deposited. The evt.bdf files are not deposited because they are event lists, not recordings; their markers are in the events.tsv files. The recordInformation.json files are not deposited: they hold device and session information with participants' initials and the exam date and time. The speech stimuli are not part of the record.
 
-Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values. Sidecar sampling frequency: 1000.0 Hz.
+## Ethics
 
-## Licence and ethics status (2026-12-05)
+The design of the experiment was planned in accordance with ethics guidelines and was approved by the Peking University Institutional Review Board.
 
-- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: The design of the experiment was planned in accordance with ethics guidelines and was approved by the Peking University Institutional Review Board.
+This sentence is quoted from section 2.1 (Participants) of the paper, https://doi.org/10.21437/Interspeech.2024-739; the paper prints the word "University" with a line-break hyphen ("Univer-sity"), which is joined here. It is also the value of EthicsApprovals in dataset_description.json. The record itself contains no ethics statement.
 
-## At a glance
+## Licence
 
-- 16 participant(s); 32 EEG recording(s); task(s): data, evt; device (sidecar): Biosemi; sampling 1000.0 Hz (conversion is signal-identical; details in Conversion above).
+CC-BY-4.0, as stated by the Zenodo record 10803229 (licence id cc-by-4.0, access right open).
+
+## Citation
+
+Yan, Yujie, Xu, Xiran, Zhu, Haolin, Tian, Pei, Ge, Zhongshu, Wu, Xihong, Chen, Jing. "Four-speaker EEG dataset". Zenodo, 2024. https://doi.org/10.5281/zenodo.10803229. Please also cite the paper https://doi.org/10.21437/Interspeech.2024-739 and, as the record asks, the ICASSP 2024 paper https://doi.org/10.1109/ICASSP48485.2024.10448013.

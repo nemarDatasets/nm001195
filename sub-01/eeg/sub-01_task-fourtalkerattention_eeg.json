@@ -1,0 +1,29 @@
+{
+  "TaskName": "FourTalkerAttention",
+  "TaskDescription": "Four-talker auditory attention. The listener sat in the centre of a circle of four loudspeakers (at +30, -30, +90 and -90 degrees, 1.6 m radius) in an anechoic chamber. In each of 40 trials, four Mandarin speech segments of about 60 s from four voices (one female, one male, and a female and a male voice with F0 raised by speech synthesis) were played at the same time, one from each loudspeaker, and the listener had been cued to attend to the voice at one loudspeaker direction and to ignore the other three. Ten of the 40 speech combinations were assigned to each of the four spatial conditions. (Source: Yan et al., Interspeech 2024, section 2.2.)",
+  "Instructions": "Attend to the talker at the cued loudspeaker direction and ignore the other three talkers.",
+  "Manufacturer": "Neuracle",
+  "ManufacturersModelName": "NeuSen Wireless EEG/ERP",
+  "SoftwareVersions": "NeuSen Recorder (Neuracle, China); version not stated upstream",
+  "CapManufacturer": "Neuracle",
+  "CapManufacturersModelName": "EEGCap64-V3.0",
+  "PowerLineFrequency": "n/a",
+  "SamplingFrequency": 1000.0,
+  "SoftwareFilters": "n/a",
+  "HardwareFilters": {
+    "BDF header prefilter field, all 64 channels": {
+      "Description": "HP: DC, LP: 250"
+    }
+  },
+  "RecordingDuration": 3983.0,
+  "RecordingType": "continuous",
+  "EEGReference": "n/a",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "10-20",
+  "EEGChannelCount": 59,
+  "EOGChannelCount": 4,
+  "ECGChannelCount": 1,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0
+}

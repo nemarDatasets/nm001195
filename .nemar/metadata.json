@@ -17,6 +17,11 @@
       "relation_type": "IsDerivedFrom"
     },
     {
+      "identifier": "10.21437/Interspeech.2024-739",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
       "identifier": "https://github.com/nemarDatasets/nm001195",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
@@ -36,7 +41,7 @@
   ],
   "resource_type_specific": "EEG Dataset",
   "sizes": [
-    "12.64 GB (33 files)"
+    "12.63 GB (16 recordings)"
   ],
   "formats": [
     ".bdf",
@@ -44,7 +49,7 @@
     ".tsv",
     ".yml"
   ],
-  "description": "A BIDS-formatted EEG dataset recorded from 16 participants in a four-talker auditory attention decoding paradigm. The deposit contains 32 Biosemi recordings sampled at 1000 Hz, about 20 hours in total. It supports research on decoding auditory spatial attention from EEG in multi-talker environments.",
+  "description": "A BIDS-formatted EEG dataset recorded from 16 participants in a four-talker auditory attention decoding task (Yan et al., Interspeech 2024). The deposit contains 16 raw 64-channel BDF recordings (Neuracle NeuSen Wireless EEG/ERP) sampled at 1000 Hz, 19.63 hours in total, with events from the recorder's own markers. It supports research on decoding auditory spatial attention from EEG in multi-talker environments.",
   "keywords": [
     {
       "term": "EEG"
