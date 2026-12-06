@@ -2,7 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Four-speaker EEG dataset (Yan et al., 2024)",
-  "description": "A BIDS conversion of raw 64-channel EEG recordings from an auditory attention decoding experiment with four simultaneous Mandarin talkers. Sixteen listeners seated in a ring of four loudspeakers in an anechoic chamber attended to one speaker direction in each of 40 trials of about 60 s. The dataset supports research on spatial auditory attention decoding from EEG.",
+  "description": "Raw 64-channel EEG recordings from sixteen listeners performing an auditory attention decoding task with four simultaneous Mandarin talkers. Participants sat at the centre of a ring of four loudspeakers in an anechoic chamber and attended to one of four directions in each of 40 trials of about 60 s. The BIDS conversion provides continuous recordings, channel metadata, and trial markers with derived attended azimuth. It supports research on spatial auditory attention decoding from EEG.",
+  "methods_description": "EEG was recorded continuously at 1000 Hz with a 64-channel Neuracle NeuSen wireless amplifier (59 EEG channels, ECG, and 4 EOG channels). Four Mandarin speech streams were played at once, one from each of four loudspeakers, in an anechoic chamber. Listeners attended to the stream from one direction (+30, -30, +90 or -90 degrees) in each of 40 trials of about 60 s.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,15 +23,13 @@
       "term": "auditory attention decoding"
     },
     {
+      "term": "selective attention"
+    },
+    {
       "term": "multi-talker speech"
     },
     {
       "term": "spatial attention"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     },
     {
       "term": "Attention",
@@ -65,20 +64,6 @@
       "relation_type": "References"
     }
   ],
-  "resource_type_general": "Dataset",
-  "resource_type_specific": "EEG Dataset",
-  "modalities": [
-    "eeg"
-  ],
-  "sizes": [
-    "12.64 GB (33 files)"
-  ],
-  "formats": [
-    ".bdf",
-    ".json",
-    ".tsv",
-    ".yml"
-  ],
   "funding_references": [
     {
       "funder_name": "High-performance Computing Platform of Peking University"
@@ -95,6 +80,19 @@
       "award_number": "12074012"
     }
   ],
-  "methods_description": "EEG was recorded continuously at 1000 Hz with a 64-channel Neuracle NeuSen wireless amplifier (59 EEG, 1 ECG and 4 EOG channels). Sixteen participants completed 40 trials of about 60 s each, with four Mandarin speech streams played simultaneously from four loudspeakers. Listeners attended to one direction and ignored the other three. Trial markers are provided in events.tsv files.",
-  "source_hash": "369a20bf7e5a8a027dce2305d6ff07761a087dcc8db89960144aa564fe6a8eda"
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "sizes": [
+    "12.64 GB (33 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".json",
+    ".tsv",
+    ".yml"
+  ],
+  "source_hash": "3196ac26cd1a52c12174d2d07f33595d0969d360660848163807b6b954da1dee"
 }
