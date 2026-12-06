@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Four-speaker EEG dataset (Yan et al., 2024)",
-  "description": "Raw 64-channel EEG recordings from sixteen listeners performing an auditory attention decoding task with four simultaneous Mandarin talkers. Participants sat at the centre of a ring of four loudspeakers in an anechoic chamber and attended to one of four directions in each of 40 trials of about 60 s. The BIDS conversion provides continuous recordings, channel metadata, and trial markers with derived attended azimuth. It supports research on spatial auditory attention decoding from EEG.",
-  "methods_description": "EEG was recorded continuously at 1000 Hz with a 64-channel Neuracle NeuSen wireless amplifier (59 EEG channels, ECG, and 4 EOG channels). Four Mandarin speech streams were played at once, one from each of four loudspeakers, in an anechoic chamber. Listeners attended to the stream from one direction (+30, -30, +90 or -90 degrees) in each of 40 trials of about 60 s.",
+  "description": "EEG recordings from sixteen normal-hearing Mandarin-speaking listeners performing an auditory attention decoding task with four simultaneous talkers. Participants sat in an anechoic chamber surrounded by four loudspeakers and attended to one talker direction while ignoring the other three. Each participant completed 40 trials of about 60 s, recorded with a 64-channel wireless EEG system at 1000 Hz. The BIDS conversion includes trial markers and the attended direction for each trial.",
+  "methods_description": "Sixteen listeners (aged 19-26) sat at the centre of a ring of four loudspeakers (+30, -30, +90, -90 degrees) in an anechoic chamber. In each of 40 trials of about 60 s, four Mandarin speech streams were played simultaneously, one per loudspeaker, and the listener attended to one direction. EEG was recorded with a 64-channel Neuracle NeuSen wireless amplifier at 1000 Hz, including ECG and four EOG channels.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,13 +23,13 @@
       "term": "auditory attention decoding"
     },
     {
-      "term": "selective attention"
-    },
-    {
       "term": "multi-talker speech"
     },
     {
       "term": "spatial attention"
+    },
+    {
+      "term": "cocktail party"
     },
     {
       "term": "Attention",
@@ -94,5 +94,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "3196ac26cd1a52c12174d2d07f33595d0969d360660848163807b6b954da1dee"
+  "source_hash": "ecb08c8e8977f3cc14a9cb46985df8ae2c5bc0f69782d133113314294d5bc18d"
 }
