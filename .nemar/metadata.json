@@ -1,6 +1,10 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Four-speaker EEG dataset (Yan et al., 2024)",
+  "description": "A BIDS conversion of raw 64-channel EEG recordings from an auditory attention decoding experiment with four simultaneous Mandarin talkers. Sixteen listeners seated in a ring of four loudspeakers in an anechoic chamber attended to one speaker direction in each of 40 trials of about 60 s. The dataset supports research on spatial auditory attention decoding from EEG.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Yan, Yujie": {},
     "Xu, Xiran": {},
@@ -10,6 +14,30 @@
     "Wu, Xihong": {},
     "Chen, Jing": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "auditory attention decoding"
+    },
+    {
+      "term": "multi-talker speech"
+    },
+    {
+      "term": "spatial attention"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "Attention",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.10803229",
@@ -30,18 +58,20 @@
       "identifier": "https://nemar.org/dataset/nm001195",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1109/ICASSP48485.2024.10448013",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
-  "title": "Four-speaker EEG dataset (Yan et al., 2024)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
-    "12.63 GB (16 recordings)"
+    "12.64 GB (33 files)"
   ],
   "formats": [
     ".bdf",
@@ -49,25 +79,22 @@
     ".tsv",
     ".yml"
   ],
-  "description": "A BIDS-formatted EEG dataset recorded from 16 participants in a four-talker auditory attention decoding task (Yan et al., Interspeech 2024). The deposit contains 16 raw 64-channel BDF recordings (Neuracle NeuSen Wireless EEG/ERP) sampled at 1000 Hz, 19.63 hours in total, with events from the recorder's own markers. It supports research on decoding auditory spatial attention from EEG in multi-talker environments.",
-  "keywords": [
+  "funding_references": [
     {
-      "term": "EEG"
+      "funder_name": "High-performance Computing Platform of Peking University"
     },
     {
-      "term": "auditory attention decoding"
+      "funder_name": "Neuracle Technology (Changzhou) Co., Ltd."
     },
     {
-      "term": "multi-talker speech"
+      "funder_name": "National Key Research and Development Program of China",
+      "award_number": "2021ZD0201503"
     },
     {
-      "term": "spatial attention"
-    },
-    {
-      "term": "Attention",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
+      "funder_name": "National Natural Science Foundation of China",
+      "award_number": "12074012"
     }
   ],
-  "source_hash": "ff3565728913a3fb9f59651d45bf7b90b173c86325fba956f6bf13c42ec1d613"
+  "methods_description": "EEG was recorded continuously at 1000 Hz with a 64-channel Neuracle NeuSen wireless amplifier (59 EEG, 1 ECG and 4 EOG channels). Sixteen participants completed 40 trials of about 60 s each, with four Mandarin speech streams played simultaneously from four loudspeakers. Listeners attended to one direction and ignored the other three. Trial markers are provided in events.tsv files.",
+  "source_hash": "369a20bf7e5a8a027dce2305d6ff07761a087dcc8db89960144aa564fe6a8eda"
 }
