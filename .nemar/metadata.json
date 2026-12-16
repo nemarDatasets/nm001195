@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Four-speaker EEG dataset (Yan et al., 2024)",
-  "description": "EEG recordings from sixteen normal-hearing Mandarin-speaking listeners performing an auditory attention decoding task with four simultaneous talkers. Participants sat inside a ring of four loudspeakers in an anechoic chamber. Over 40 trials of about 60 s each, they attended to one speech stream from a single direction and ignored the other three. EEG was recorded continuously with a 64-channel wireless amplifier at 1000 Hz and is provided in BIDS format with trial markers and derived attended-direction labels.",
-  "methods_description": "Sixteen university students (aged 19-26, normal hearing, right-handed native Mandarin speakers) sat in an anechoic chamber surrounded by four loudspeakers at +30, -30, +90 and -90 degrees. Four Mandarin speech streams (55 dB LAeq) were played at once. Each of 40 trials lasted about 60 s, and the listener attended to the stream from one direction. EEG was recorded at 1000 Hz with a 64-channel Neuracle NeuSen wireless amplifier. The 64 channels were 59 EEG, 1 ECG and 4 EOG channels.",
+  "description": "A 64-channel EEG dataset of auditory attention decoding in a four-talker environment. Sixteen normal-hearing native Mandarin listeners sat at the centre of a ring of four loudspeakers in an anechoic chamber. In each of 40 trials of about 60 s, they attended to one of four simultaneous speech streams and ignored the other three. The data are a BIDS conversion of the raw recordings, with trial markers in events files and the attended direction derived from the authors' code repository.",
+  "methods_description": "EEG was recorded continuously at 1000 Hz with a 64-channel Neuracle NeuSen wireless amplifier. The setup included 59 EEG channels, one ECG channel and four EOG channels. Participants sat in an anechoic chamber surrounded by four loudspeakers at +30, -30, +90 and -90 degrees, played at 55 dB LAeq. The stimuli were 60 s segments of a Mandarin audiobook read by one female and one male speaker, plus copies with raised F0, combined into 40 four-talker trials per participant.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,16 +23,23 @@
       "term": "auditory attention decoding"
     },
     {
-      "term": "selective attention"
-    },
-    {
       "term": "multi-talker speech"
     },
     {
-      "term": "cocktail party"
+      "term": "spatial attention"
     },
     {
       "term": "Mandarin"
+    },
+    {
+      "term": "Attention",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -92,5 +99,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "11fd8c85fabaf807276ad62ace236679e79db61d80181544b581447fe6c4dae3"
+  "source_hash": "06edf6943b4d7953e8aa55785c72760f73bb001522afcd043582e6234eb88418"
 }
