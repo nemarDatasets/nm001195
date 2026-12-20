@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Four-speaker EEG dataset (Yan et al., 2024)",
-  "description": "EEG recordings from sixteen listeners performing an auditory attention decoding task with four simultaneous Mandarin talkers. Each listener sat in the centre of a ring of four loudspeakers in an anechoic chamber and attended to one loudspeaker direction in each of 40 trials of about 60 s. Data were recorded continuously with a 64-channel wireless amplifier at 1000 Hz and are provided in BIDS format with event markers for each trial.",
-  "methods_description": "Sixteen normal-hearing, right-handed native Mandarin-speaking university students (aged 19-26) listened to four concurrent 60 s speech streams from a Mandarin audiobook, presented from loudspeakers at +30, -30, +90 and -90 degrees at 55 dB LAeq in an anechoic chamber. They attended to one direction per trial over 40 trials. EEG was recorded with a 64-channel Neuracle NeuSen wireless amplifier at 1000 Hz, including ECG and four EOG channels.",
+  "description": "EEG recordings from sixteen listeners performing an auditory attention decoding task with four simultaneous Mandarin talkers presented from loudspeakers at +30, -30, +90 and -90 degrees in an anechoic chamber. Each participant completed 40 trials of about 60 s, attending to one speaker direction while ignoring the other three. Data were recorded with a 64-channel wireless amplifier at 1000 Hz and are provided in BIDS format with trial markers and derived attended direction.",
+  "methods_description": "Sixteen normal-hearing, right-handed native Mandarin-speaking university students (19-26 years) sat at the centre of a ring of four loudspeakers in an anechoic chamber. Four 60 s Mandarin speech streams (male and female readers, with F0-shifted copies) were played at 55 dB LAeq, and participants attended to one direction per trial over 40 trials. EEG was recorded continuously with a 64-channel Neuracle NeuSen wireless amplifier at 1000 Hz, including ECG and four EOG channels.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,10 +23,10 @@
       "term": "auditory attention decoding"
     },
     {
-      "term": "cocktail party"
+      "term": "multi-talker speech"
     },
     {
-      "term": "multi-talker speech"
+      "term": "cocktail party"
     },
     {
       "term": "spatial attention"
@@ -35,6 +35,11 @@
       "term": "Attention",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -94,5 +99,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "a4f31f5d74998890c428a703c30950f8142ed4da616fbcf6ede508eb54f8d9c4"
+  "source_hash": "59b3150d15f31f4ed3a98f70dee0b86684a7ed5a44df0f853bb49da1d0cda64c"
 }
