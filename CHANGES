@@ -1,3 +1,7 @@
+1.0.7	2026-12-26
+	- Reconciled README Source and version statement with dataset_description.json SourceDatasets[0].Version (1.0.0) and CHANGES.
+	- Expanded dataset_description.json Name to specify selective auditory attention decoding in normal-hearing Mandarin-speaking adults.
+
 1.0.6	2026-12-20
 	- Pinned SourceDatasets[0].Version to 1.0.0 in dataset_description.json, added official CC-BY-4.0 LICENSE file, and formatted CHANGES version headers with tabs.
 

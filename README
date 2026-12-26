@@ -6,7 +6,7 @@ This dataset is a BIDS conversion of the raw EEG recordings of an auditory atten
 
 ## Source and version
 
-- Upstream record: "Four-speaker EEG dataset", Zenodo record 10803229, DOI 10.5281/zenodo.10803229, https://zenodo.org/records/10803229, published 2024-03-11, licence CC-BY-4.0. The record has a single version and carries no version number. dataset_description.json (SourceDatasets), this README and CHANGES give the same DOI and record.
+- Upstream record: "Four-speaker EEG dataset", Zenodo record 10803229, DOI 10.5281/zenodo.10803229, https://zenodo.org/records/10803229, published 2024-03-11, licence CC-BY-4.0. The record has a single release (recorded as version 1.0.0 in dataset_description.json SourceDatasets and CHANGES). dataset_description.json (SourceDatasets), this README and CHANGES give the same DOI and record.
 - The record holds one file, EEG_raw.zip (8,780,644,897 bytes), with one folder per participant (sub1 to sub16) containing data.bdf, evt.bdf and recordInformation.json. The authors listed in dataset_description.json are the seven creators of the record.
 - The Name of this dataset is the record title with the first author and year added, because the title has fewer than 25 characters.
 
