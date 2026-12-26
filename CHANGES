@@ -1,4 +1,12 @@
 1.0.8	2026-12-26
+	- Documented reconciliation of all 32 BDF files (16 live HEAD EEG recordings in sub-*/eeg/*_eeg.bdf, 12.6 GB, plus 16 restored NeuSen event annotation files in sourcedata/*_events.bdf with 1284 markers extracted into *_events.tsv).
+	- Distinguished upstream source release (Zenodo 10.5281/zenodo.10803229, SourceDatasets[0].Version=1.0.0) from local NEMAR deposit version.
+
+1.0.9	2026-12-26
+  - Added a README inventory of all 32 BDF files. The 16 previously unreferenced objects are the event files restored under sourcedata/ in 1.0.8 using their original annex keys.
+  - Clarified how the event files pair with the 16 continuous EEG recordings and supply the 1,284 markers in the BIDS tables.
+
+1.0.8	2026-12-26
   - Restored the 16 anonymized event BDFs as source files for the 1,284 BIDS markers. The 16 EEG recordings are unchanged.
   - Documented event timing, source scope and the short Zenodo title. Removed the inferred voltage unit from channel tables and clarified participant labels.
   - Added the NeuralReport quality report for the EEG recordings.
