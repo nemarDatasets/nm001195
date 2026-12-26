@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Four-speaker EEG dataset: selective auditory attention decoding in normal-hearing Mandarin-speaking adults (Yan et al., 2024)",
-  "description": "EEG recordings from sixteen normal-hearing, Mandarin-speaking adults performing a selective auditory attention task with four simultaneous talkers presented from loudspeakers at +30, -30, +90 and -90 degrees in an anechoic chamber. Each participant completed 40 trials of about 60 s, attending to one speech stream while ignoring the other three. The dataset is a BIDS conversion of the raw 64-channel recordings, with trial markers and the derived attended direction, intended for auditory attention decoding research.",
-  "methods_description": "EEG was recorded continuously at 1000 Hz with a 64-channel Neuracle NeuSen wireless amplifier (59 EEG, ECG and four EOG channels). Participants sat at the centre of a ring of four loudspeakers in an anechoic chamber. Four Mandarin speech streams from a translation of Twenty Thousand Leagues under the Sea, read by one female and one male speaker with raised-F0 copies, were played at 55 dB LAeq, and participants attended to one direction per trial over 40 trials.",
+  "description": "Raw 64-channel EEG recordings from sixteen normal-hearing, Mandarin-speaking adults performing a selective auditory attention task with four simultaneous talkers. Listeners sat at the centre of a ring of four loudspeakers in an anechoic chamber and attended to one speech stream from one direction while ignoring the other three, across 40 trials of about 60 s each. The dataset supports research on auditory attention decoding in multi-talker environments and is a BIDS conversion of the original Zenodo deposit.",
+  "methods_description": "EEG was recorded continuously at 1000 Hz with a 64-channel Neuracle NeuSen wireless amplifier. The channels comprised 59 scalp EEG channels, one ECG channel and four EOG channels. Participants were sixteen university students aged 19 to 26 years. Four Mandarin speech streams, taken from a Mandarin translation of Twenty Thousand Leagues under the Sea and read by a female and a male speaker (with raised-F0 copies), were played simultaneously from loudspeakers at +30, -30, +90 and -90 degrees at 55 dB LAeq. Each participant completed 40 trials.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,7 +23,10 @@
       "term": "auditory attention decoding"
     },
     {
-      "term": "selective attention"
+      "term": "Attention",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
     },
     {
       "term": "multi-talker speech"
@@ -32,14 +35,7 @@
       "term": "Mandarin"
     },
     {
-      "term": "Attention",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "cocktail party"
     }
   ],
   "related_identifiers": [
@@ -99,5 +95,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "323416e9a03e116fcaf44a44f72335aa985cbce873755e98601784fb292da4fd"
+  "source_hash": "f069cadc7c64ed7c350b75013d1de5d89057e934eb8e4c094c4e54645979e603"
 }
