@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Four-speaker EEG dataset (Yan et al., 2024)",
-  "description": "Raw continuous EEG recorded from 16 normal-hearing Mandarin-speaking adults performing a four-talker auditory attention task. Listeners attended to one of four simultaneous talkers, located at ±30° and ±90° azimuth, across 40 trials in an anechoic chamber. The dataset supports research on auditory spatial attention decoding.",
-  "methods_description": "EEG was recorded with a Neuracle NeuSen wireless system at 1000 Hz, with 64 channels: 59 scalp EEG, four EOG and one ECG. Each of 40 trials cued attention to one of four talkers at azimuths of +30°, -30°, +90° or -90°. Event markers are provided as BIDS event tables with attended azimuth annotations.",
+  "description": "Raw continuous EEG recorded from 16 normal-hearing Mandarin-speaking adults performing a four-talker auditory attention task. Across 40 trials in an anechoic chamber, each listener attended to one of four simultaneous talkers located at +30°, -30°, +90° or -90° azimuth. The dataset supports research on EEG-based auditory spatial attention decoding.",
+  "methods_description": "EEG was recorded with a Neuracle NeuSen wireless system at 1000 Hz. The files retain 59 scalp EEG channels, four EOG channels and one ECG channel. Participants attended to one of four simultaneous talkers over 40 trials in an anechoic chamber. Trial events were stored as integer markers, and cued azimuths were assigned per trial.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,13 +23,13 @@
       "term": "auditory attention decoding"
     },
     {
-      "term": "multi-talker speech"
+      "term": "cocktail party"
     },
     {
       "term": "spatial attention"
     },
     {
-      "term": "cocktail party"
+      "term": "multi-talker speech"
     },
     {
       "term": "Attention",
@@ -96,5 +96,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "af7460796b6d0662fb14638fdfc65c05d09cb8f9e53484e5cae8cf9bbd3c83ae"
+  "source_hash": "830fb2a743b904d98b9eca68ce008a08e02c368e420ea2d8f3ee46910b791249"
 }
