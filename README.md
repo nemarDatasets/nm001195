@@ -31,7 +31,7 @@ The `attended_azimuth_deg` column combines the authors' trial assignments in `sb
 
 ## Acquisition and signal quality
 
-The Neuracle NeuSen wireless system recorded 64 channels at 1,000 Hz. The files retain 59 scalp EEG channels, four EOG channels and one ECG channel. The BDF prefilter fields indicate DC to 250 Hz. The acquisition reference, ground and mains frequency are undocumented. The conversion preserves the acquisition sampling rate and signal samples. The paper describes further filtering, re-referencing and downsampling for analysis.
+The Neuracle NeuSen wireless system recorded 64 channels at 1000 Hz. The files retain 59 scalp EEG channels, four EOG channels and one ECG channel. The BDF prefilter fields indicate DC to 250 Hz. The acquisition reference, ground and mains frequency are undocumented. The conversion preserves the acquisition sampling rate and signal samples. The paper describes further filtering, re-referencing and downsampling for analysis.
 
 The BDF physical dimension reads `?V`. The channel tables use `n/a` because the voltage prefix cannot be verified. Check the scaling before interpreting absolute amplitudes. One P3 channel is marked bad because it stays at the negative amplifier limit.
 
@@ -48,12 +48,9 @@ The Zenodo release uses CC-BY-4.0. See `LICENSE`. Please cite the dataset and bo
 - Yan et al. (2024). [Auditory Attention Decoding in Four-Talker Environment with EEG](https://doi.org/10.21437/Interspeech.2024-739). Interspeech, 432–436.
 - Xu et al. (2024). [A DenseNet-Based Method for Decoding Auditory Spatial Attention with EEG](https://doi.org/10.1109/ICASSP48485.2024.10448013). ICASSP, 1946–1950.
 
-## Recording Parameters and File Organization
+## BIDS directory layout
 
-All 16 EEG recordings (`sub-01` through `sub-16`) were acquired at a sampling rate of **1000 Hz** (64 channels: 59 EEG, 1 ECG, 4 EOG).
-
-### BIDS Directory Layout
-- `dataset_description.json`, `participants.tsv`, `README.md`, `CHANGES`, `LICENSE`: dataset-level metadata and documentation.
-- `sub-01/eeg/` through `sub-16/eeg/`: raw BioSemi/Neuracle `.bdf` EEG recordings with corresponding `*_eeg.json`, `*_channels.tsv`, and `*_events.tsv` sidecars.
-- `sourcedata/sub-01/` through `sourcedata/sub-16/`: 16 per-subject NeuSen Recorder event annotation files (`*_task-fourtalkerattention_events.bdf`).
-- `derivatives/neuralreport/report.html`: automated QC report.
+- The root contains dataset metadata, the participant table and its data dictionary, the task event dictionary, the licence and the change history.
+- Each `sub-*/eeg/` directory contains one Neuracle recording in BioSemi Data Format (BDF), its acquisition sidecar, the channel table and the event table.
+- Each `sourcedata/sub-*/` directory contains the companion NeuSen event file (`*_events.bdf`).
+- The `derivatives/neuralreport/` directory contains the quality report and its machine-readable summary.
