@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Four-speaker EEG dataset (Yan et al., 2024)",
-  "description": "Raw continuous EEG from 16 normal-hearing Mandarin-speaking adults performing a four-talker auditory spatial attention task in an anechoic chamber. Listeners attended to one of four simultaneous talkers, at azimuths of ±30° and ±90°, across 40 trials. Recordings used a 64-channel wireless system at 1,000 Hz, and the dataset supports research on auditory attention decoding.",
-  "methods_description": "EEG was recorded with a Neuracle NeuSen wireless system (64 channels at 1,000 Hz: 59 scalp EEG, 4 EOG and 1 ECG channels) while participants attended to one of four simultaneous talkers over 40 trials. Event markers codes 1-40 were converted to BIDS events tables with attended azimuth labels derived from the authors' trial assignments.",
+  "description": "Raw continuous EEG from 16 Mandarin-speaking, normal-hearing adults performing a four-talker auditory attention task. In each of 40 trials in an anechoic chamber, listeners attended to one of four simultaneous talkers located at +30°, -30°, +90° or -90° azimuth. The recordings include 59 scalp EEG, 4 EOG and 1 ECG channels sampled at 1,000 Hz, and support research on auditory spatial attention decoding.",
+  "methods_description": "EEG was recorded with a Neuracle NeuSen wireless system at 1,000 Hz (64 channels: 59 EEG, 4 EOG, 1 ECG) in an anechoic chamber. Each participant completed 40 trials in which they attended to one of four simultaneous talkers. Event markers were converted to BIDS events tables with attended azimuth labels derived from the authors' trial assignments.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -32,9 +32,9 @@
       "term": "spatial attention"
     },
     {
-      "term": "Electroencephalography",
+      "term": "Attention",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
     }
   ],
   "related_identifiers": [
@@ -96,5 +96,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "39a77fbaf013196add3fe05a1f2c4da7189a4651bb4986ec34f87083ccb7b65a"
+  "source_hash": "5bcc67040834007f85a9fdfda1b67c5ecac6d89fb97fe1143cf2d145b8468ee1"
 }
