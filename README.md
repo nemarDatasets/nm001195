@@ -52,5 +52,5 @@ The Zenodo release uses CC-BY-4.0. See `LICENSE`. Please cite the dataset and bo
 
 - The root contains dataset metadata, the participant table and its data dictionary, the task event dictionary, the licence and the change history.
 - Each `sub-*/eeg/` directory contains one Neuracle recording in BioSemi Data Format (BDF), its acquisition sidecar, the channel table and the event table.
-- Each `sourcedata/sub-*/` directory contains the companion NeuSen event file (`*_events.bdf`).
+- Each per-subject directory under `sourcedata/` contains the companion NeuSen event file (`*_events.bdf`).
 - The `derivatives/neuralreport/` directory contains the quality report and its machine-readable summary.
