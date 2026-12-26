@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Four-speaker EEG dataset (Yan et al., 2024)",
-  "description": "Raw continuous EEG recorded from 16 normal-hearing Mandarin-speaking adults performing a four-talker auditory attention task. Across 40 trials in an anechoic chamber, each listener attended to one of four simultaneous talkers located at +30°, -30°, +90° or -90° azimuth. The dataset supports research on EEG-based auditory spatial attention decoding.",
-  "methods_description": "EEG was recorded with a Neuracle NeuSen wireless system at 1000 Hz. The files retain 59 scalp EEG channels, four EOG channels and one ECG channel. Participants attended to one of four simultaneous talkers over 40 trials in an anechoic chamber. Trial events were stored as integer markers, and cued azimuths were assigned per trial.",
+  "description": "Raw continuous EEG recorded from 16 normal-hearing Mandarin-speaking adults who attended to one of four simultaneous talkers across 40 trials in an anechoic chamber. The dataset supports research on auditory spatial attention decoding in multi-talker environments. Recordings were made with a 64-channel Neuracle NeuSen wireless system at 1000 Hz, with event tables giving the cued azimuth for each trial.",
+  "methods_description": "EEG was recorded with a Neuracle NeuSen wireless system (64 channels at 1000 Hz: 59 scalp EEG, 4 EOG, 1 ECG) in an anechoic chamber. Each participant completed 40 trials in which they attended to one of four simultaneous talkers at cued azimuths of +30, -30, +90 or -90 degrees. Event markers (codes 1-40) were converted to BIDS event tables.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,13 +23,13 @@
       "term": "auditory attention decoding"
     },
     {
-      "term": "cocktail party"
+      "term": "multi-talker speech"
     },
     {
       "term": "spatial attention"
     },
     {
-      "term": "multi-talker speech"
+      "term": "cocktail party"
     },
     {
       "term": "Attention",
@@ -96,5 +96,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "830fb2a743b904d98b9eca68ce008a08e02c368e420ea2d8f3ee46910b791249"
+  "source_hash": "cc751def3e550b1214d72c819360ac8006342185359394e3e868f492d85cf297"
 }
