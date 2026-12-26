@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Four-speaker EEG dataset (Yan et al., 2024)",
-  "description": "Raw continuous EEG from 16 Mandarin-speaking, normal-hearing adults performing a four-talker auditory attention task. In each of 40 trials in an anechoic chamber, listeners attended to one of four simultaneous talkers located at +30°, -30°, +90° or -90° azimuth. The recordings include 59 scalp EEG, 4 EOG and 1 ECG channels sampled at 1,000 Hz, and support research on auditory spatial attention decoding.",
-  "methods_description": "EEG was recorded with a Neuracle NeuSen wireless system at 1,000 Hz (64 channels: 59 EEG, 4 EOG, 1 ECG) in an anechoic chamber. Each participant completed 40 trials in which they attended to one of four simultaneous talkers. Event markers were converted to BIDS events tables with attended azimuth labels derived from the authors' trial assignments.",
+  "description": "Raw continuous EEG recorded from 16 normal-hearing Mandarin-speaking adults performing a four-talker auditory attention task. Listeners attended to one of four simultaneous talkers, located at ±30° and ±90° azimuth, across 40 trials in an anechoic chamber. The dataset supports research on auditory spatial attention decoding.",
+  "methods_description": "EEG was recorded with a Neuracle NeuSen wireless system at 1000 Hz, with 64 channels: 59 scalp EEG, four EOG and one ECG. Each of 40 trials cued attention to one of four talkers at azimuths of +30°, -30°, +90° or -90°. Event markers are provided as BIDS event tables with attended azimuth annotations.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,13 +23,13 @@
       "term": "auditory attention decoding"
     },
     {
-      "term": "selective attention"
-    },
-    {
       "term": "multi-talker speech"
     },
     {
       "term": "spatial attention"
+    },
+    {
+      "term": "cocktail party"
     },
     {
       "term": "Attention",
@@ -96,5 +96,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "5bcc67040834007f85a9fdfda1b67c5ecac6d89fb97fe1143cf2d145b8468ee1"
+  "source_hash": "af7460796b6d0662fb14638fdfc65c05d09cb8f9e53484e5cae8cf9bbd3c83ae"
 }
