@@ -1,3 +1,8 @@
+1.0.8	2026-12-26
+	- Restored the 16 anonymized event BDFs as source files for the 1,284 BIDS markers. The 16 EEG recordings are unchanged.
+	- Documented event timing, source scope and the short Zenodo title. Removed the inferred voltage unit from channel tables and clarified participant labels.
+	- Added the NeuralReport quality report for the EEG recordings.
+
 1.0.7	2026-12-26
 	- Reconciled README Source and version statement with dataset_description.json SourceDatasets[0].Version (1.0.0) and CHANGES.
 	- Expanded dataset_description.json Name to specify selective auditory attention decoding in normal-hearing Mandarin-speaking adults.

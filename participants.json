@@ -1,5 +1,5 @@
 {
   "participant_id": {
-    "Description": "Participant label: the number of the upstream folder sub<N> in EEG_raw.zip, zero padded (sub1 is sub-01). One label per participant; the files contain no further demographics."
+    "Description": "Pseudonymous BIDS participant label. Each listener contributed one continuous recording."
   }
 }

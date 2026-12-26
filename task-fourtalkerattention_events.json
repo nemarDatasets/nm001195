@@ -8,7 +8,7 @@
     "Units": "s"
   },
   "trial_type": {
-    "Description": "Marker code exactly as annotated in evt.bdf by the NeuSen Recorder (integer 1-40). Markers come in pairs of the same code 60 s apart; what the second marker of a pair marks is not documented upstream.",
+    "Description": "Trial code from the recorder. Most codes occur twice, about 60 seconds apart. Extra markers are retained.",
     "Levels": {
       "1": "Marker code 1 as recorded",
       "2": "Marker code 2 as recorded",
@@ -59,7 +59,7 @@
     "Description": "Onset as a sample index at 1000 Hz, first sample 0 (onset in seconds times 1000, rounded)."
   },
   "attended_azimuth_deg": {
-    "Description": "Azimuth in degrees of the loudspeaker the listener was cued to attend in the trial with this marker code. Derived from the upstream code repository https://github.com/xuxiran/AAD_4direction_code: file AAD/analysis/matlab/code_space/sb_dir/1.mat (variable dire, 40 values, 1 for labels 1-10, 2 for 11-20, 3 for 21-30, 4 for 31-40), which preprocess_IIR.m applies to every participant, and the paper (Yan et al., Interspeech 2024, section 2.8: classes 1, 2, 3, 4 are the attended locations +30, -30, +90, -90 degrees). Not recorded in the EEG files themselves.",
+    "Description": "Cued loudspeaker azimuth derived from the trial code. The authors’ direction table and the class definitions in Yan et al. (2024) give +30° for 1–10, −30° for 11–20, +90° for 21–30 and −90° for 31–40. See README.md for the source code revision.",
     "Units": "degrees"
   }
 }
