@@ -47,3 +47,13 @@ The Zenodo release uses CC-BY-4.0. See `LICENSE`. Please cite the dataset and bo
 
 - Yan et al. (2024). [Auditory Attention Decoding in Four-Talker Environment with EEG](https://doi.org/10.21437/Interspeech.2024-739). Interspeech, 432–436.
 - Xu et al. (2024). [A DenseNet-Based Method for Decoding Auditory Spatial Attention with EEG](https://doi.org/10.1109/ICASSP48485.2024.10448013). ICASSP, 1946–1950.
+
+## Recording Parameters and File Organization
+
+All 16 EEG recordings (`sub-01` through `sub-16`) were acquired at a sampling rate of **1000 Hz** (64 channels: 59 EEG, 1 ECG, 4 EOG).
+
+### BIDS Directory Layout
+- `dataset_description.json`, `participants.tsv`, `README.md`, `CHANGES`, `LICENSE`: dataset-level metadata and documentation.
+- `sub-01/eeg/` through `sub-16/eeg/`: raw BioSemi/Neuracle `.bdf` EEG recordings with corresponding `*_eeg.json`, `*_channels.tsv`, and `*_events.tsv` sidecars.
+- `sourcedata/sub-01/` through `sourcedata/sub-16/`: 16 per-subject NeuSen Recorder event annotation files (`*_task-fourtalkerattention_events.bdf`).
+- `derivatives/neuralreport/report.html`: automated QC report.
