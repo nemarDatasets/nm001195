@@ -1,4 +1,4 @@
-1.0.8	2026-12-26
+1.0.10	2026-12-26
 	- Documented reconciliation of all 32 BDF files (16 live HEAD EEG recordings in sub-*/eeg/*_eeg.bdf, 12.6 GB, plus 16 restored NeuSen event annotation files in sourcedata/*_events.bdf with 1284 markers extracted into *_events.tsv).
 	- Distinguished upstream source release (Zenodo 10.5281/zenodo.10803229, SourceDatasets[0].Version=1.0.0) from local NEMAR deposit version.
 
