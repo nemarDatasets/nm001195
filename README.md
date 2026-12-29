@@ -1,4 +1,4 @@
-# Four-speaker EEG dataset (Yan et al., 2024)
+# Four-speaker EEG dataset (selective auditory attention, 16 normal-hearing listeners)
 
 This BIDS conversion contains raw, continuous EEG from 16 Mandarin-speaking adults with normal hearing. Each listener attended to one of four simultaneous talkers during 40 trials in an anechoic chamber. The label `task-fourtalkerattention` denotes this four-talker auditory attention experiment.
 

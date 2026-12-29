@@ -1,5 +1,5 @@
 {
-  "Name": "Four-speaker EEG dataset (Yan et al., 2024)",
+  "Name": "Four-speaker EEG dataset (selective auditory attention, 16 normal-hearing listeners)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -28,7 +28,7 @@
   "EthicsApprovals": [
     "The design of the experiment was planned in accordance with ethics guidelines and was approved by the Peking University Institutional Review Board."
   ],
-  "Version": "1.0.10",
+  "Version": "1.0.11",
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
   "Funding": [
     "National Key Research and Development Program of China (No.2021ZD0201503)",

@@ -2,7 +2,7 @@
   "qc_passed": true,
   "generated_at": "2026-12-26T22:44:33+00:00",
   "dataset_id": "nm001195",
-  "dataset_title": "Four-speaker EEG dataset (Yan et al., 2024)",
+  "dataset_title": "Four-speaker EEG dataset (selective auditory attention, 16 normal-hearing listeners)",
   "modality": "eeg",
   "wrapper_class": "NemarBidsEeg",
   "tier": "light",

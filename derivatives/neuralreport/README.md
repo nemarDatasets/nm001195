@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `Four-speaker EEG dataset (Yan et al., 2024)`.
+Automated signal quality and feasibility summary for `Four-speaker EEG dataset (selective auditory attention, 16 normal-hearing listeners)`.
 
 - **QC Status**: PASSED
 - **Modality**: EEG

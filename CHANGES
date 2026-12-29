@@ -1,3 +1,6 @@
+1.0.11	2026-12-29
+  - Name: kept the title of the source and added what the data are. No recording changed.
+
 1.0.10	2026-12-26
   - README: one sentence on files left out; this history shortened (2026-12-28).
   - Documented all 32 BDF files: 16 EEG recordings (12.6 GB) and 16 event files in sourcedata/ with the 1284 markers of the *_events.tsv tables.
