@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Four-speaker EEG dataset (Yan et al., 2024)",
-  "description": "Raw continuous EEG recorded from 16 normal-hearing Mandarin-speaking adults performing a four-talker auditory attention task. Listeners attended to one of four simultaneous talkers, located at ±30° and ±90° azimuth, across 40 trials in an anechoic chamber. The dataset supports research on auditory spatial attention decoding and is a BIDS conversion of the original Zenodo release.",
-  "methods_description": "EEG was recorded with a Neuracle NeuSen wireless system at 1000 Hz with 64 channels: 59 scalp EEG, four EOG and one ECG. Each of 16 participants completed 40 trials in an anechoic chamber. Event markers (codes 1-40) were converted to BIDS event tables with attended azimuth labels.",
+  "title": "Four-speaker EEG dataset (selective auditory attention, 16 normal-hearing listeners)",
+  "description": "Raw continuous EEG recorded from 16 normal-hearing Mandarin-speaking adults performing a selective auditory attention task with four simultaneous talkers. Each listener completed 40 trials in an anechoic chamber, attending to a talker cued at one of four azimuths (±30°, ±90°). The dataset supports research on EEG-based auditory attention decoding and is provided in BIDS format with event tables and a quality report.",
+  "methods_description": "EEG was recorded with a Neuracle NeuSen wireless system at 1000 Hz using 64 channels (59 scalp EEG, four EOG, one ECG). Participants attended to one of four simultaneous talkers over 40 trials in an anechoic chamber. Trial markers (codes 1-40) map to cued azimuths of +30°, -30°, +90° and -90°.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,10 +23,10 @@
       "term": "auditory attention decoding"
     },
     {
-      "term": "cocktail party"
+      "term": "selective attention"
     },
     {
-      "term": "spatial attention"
+      "term": "cocktail party"
     },
     {
       "term": "multi-talker speech"
@@ -35,6 +35,11 @@
       "term": "Attention",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
+    },
+    {
+      "term": "Auditory Perception",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001307"
     }
   ],
   "related_identifiers": [
@@ -95,5 +100,5 @@
     ".md",
     ".tsv"
   ],
-  "source_hash": "26a154e4129cb36d085b8e8a00da414f6e40296f29556d67b9ac2599dc3f6ee4"
+  "source_hash": "4e0462d4e14a2810ff32cf83ea080e9e4a82afdcb40f49f3faf2d10916e934c9"
 }
