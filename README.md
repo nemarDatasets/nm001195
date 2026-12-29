@@ -8,7 +8,7 @@ Yan, Yujie, Xu, Xiran, Zhu, Haolin, Tian, Pei, Ge, Zhongshu, Wu, Xihong and Chen
 
 ## Scope and conversion
 
-The source archive `EEG_raw.zip` contains one folder per listener. All 16 continuous EEG files and all 16 companion event files are included. The BDF headers use placeholder participant and recording fields and a fixed start of 01.01.85 at 00.00.00. The 16 session metadata files (`recordInformation.json`) are omitted because they contain identifying information. The original speech audio is outside the Zenodo release.
+The source archive `EEG_raw.zip` contains one folder per listener. All 16 continuous EEG files and all 16 companion event files are included. The BDF headers use placeholder participant and recording fields and a fixed start of 01.01.85 at 00.00.00. Session metadata files are not included. The original speech audio is outside the Zenodo release.
 
 The subject directories contain one EEG BDF per listener, with channel and event tables and acquisition metadata. Durations range from 3,969 to 5,494 seconds and total 70,657 seconds (19.63 hours). The quality report is in `derivatives/neuralreport/report.html`.
 
