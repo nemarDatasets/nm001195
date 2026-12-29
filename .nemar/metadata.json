@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Four-speaker EEG dataset (Yan et al., 2024)",
-  "description": "Raw continuous EEG recorded from 16 normal-hearing Mandarin-speaking adults who attended to one of four simultaneous talkers across 40 trials in an anechoic chamber. The dataset supports research on auditory spatial attention decoding in multi-talker environments. Recordings were made with a 64-channel Neuracle NeuSen wireless system at 1000 Hz, with event tables giving the cued azimuth for each trial.",
-  "methods_description": "EEG was recorded with a Neuracle NeuSen wireless system (64 channels at 1000 Hz: 59 scalp EEG, 4 EOG, 1 ECG) in an anechoic chamber. Each participant completed 40 trials in which they attended to one of four simultaneous talkers at cued azimuths of +30, -30, +90 or -90 degrees. Event markers (codes 1-40) were converted to BIDS event tables.",
+  "description": "Raw continuous EEG recorded from 16 normal-hearing Mandarin-speaking adults performing a four-talker auditory attention task. Listeners attended to one of four simultaneous talkers, located at ±30° and ±90° azimuth, across 40 trials in an anechoic chamber. The dataset supports research on auditory spatial attention decoding and is a BIDS conversion of the original Zenodo release.",
+  "methods_description": "EEG was recorded with a Neuracle NeuSen wireless system at 1000 Hz with 64 channels: 59 scalp EEG, four EOG and one ECG. Each of 16 participants completed 40 trials in an anechoic chamber. Event markers (codes 1-40) were converted to BIDS event tables with attended azimuth labels.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,13 +23,13 @@
       "term": "auditory attention decoding"
     },
     {
-      "term": "multi-talker speech"
+      "term": "cocktail party"
     },
     {
       "term": "spatial attention"
     },
     {
-      "term": "cocktail party"
+      "term": "multi-talker speech"
     },
     {
       "term": "Attention",
@@ -93,8 +93,7 @@
     ".html",
     ".json",
     ".md",
-    ".tsv",
-    ".yml"
+    ".tsv"
   ],
-  "source_hash": "cc751def3e550b1214d72c819360ac8006342185359394e3e868f492d85cf297"
+  "source_hash": "26a154e4129cb36d085b8e8a00da414f6e40296f29556d67b9ac2599dc3f6ee4"
 }
