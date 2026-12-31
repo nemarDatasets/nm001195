@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Four-speaker EEG dataset (selective auditory attention, 16 normal-hearing listeners)",
-  "description": "Raw continuous EEG recorded from 16 normal-hearing Mandarin-speaking adults performing a selective auditory attention task with four simultaneous talkers. Each listener completed 40 trials in an anechoic chamber, attending to a talker cued at one of four azimuths (±30°, ±90°). The dataset supports research on EEG-based auditory attention decoding and is provided in BIDS format with event tables and a quality report.",
-  "methods_description": "EEG was recorded with a Neuracle NeuSen wireless system at 1000 Hz using 64 channels (59 scalp EEG, four EOG, one ECG). Participants attended to one of four simultaneous talkers over 40 trials in an anechoic chamber. Trial markers (codes 1-40) map to cued azimuths of +30°, -30°, +90° and -90°.",
+  "description": "Raw continuous EEG from 16 normal-hearing Mandarin-speaking adults performing a selective auditory attention task with four simultaneous talkers in an anechoic chamber. Each listener completed 40 trials, attending to one of four cued azimuths (±30°, ±90°). Recordings used a 64-channel Neuracle NeuSen wireless system at 1000 Hz, and the dataset supports research on auditory attention decoding.",
+  "methods_description": "EEG was recorded with a Neuracle NeuSen wireless system (64 channels at 1000 Hz; 59 scalp EEG, 4 EOG and 1 ECG channels) while listeners attended to one of four simultaneous talkers across 40 trials in an anechoic chamber. Event markers encode trial codes 1-40, mapped to cued azimuths of +30°, -30°, +90° and -90°.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,7 +23,10 @@
       "term": "auditory attention decoding"
     },
     {
-      "term": "selective attention"
+      "term": "Attention",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
     },
     {
       "term": "cocktail party"
@@ -32,14 +35,7 @@
       "term": "multi-talker speech"
     },
     {
-      "term": "Attention",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
-    },
-    {
-      "term": "Auditory Perception",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D001307"
+      "term": "auditory spatial attention"
     }
   ],
   "related_identifiers": [
@@ -100,5 +96,5 @@
     ".md",
     ".tsv"
   ],
-  "source_hash": "4e0462d4e14a2810ff32cf83ea080e9e4a82afdcb40f49f3faf2d10916e934c9"
+  "source_hash": "89da97e9bace99ec7cf4dccbfba432a8f05c723f15da9102f291183c471ceda4"
 }
